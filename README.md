@@ -28,3 +28,7 @@ jobs:
 ```
 
 For all parameters, see [action.yml](action.yml).
+
+## Releasing
+
+Push a stable `vX.Y.Z` tag to release. The floating `vX` and `vX.Y` tags are updated automatically by [github-action-update-version-tags](https://github.com/wcm-io-devops/github-action-update-version-tags).
